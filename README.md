@@ -76,4 +76,4 @@ Each folder has one `.sql` script and one case study `.pdf` report.
 
 ## Author
 
-**Shailesh Pawar** | Data Science graduate, Pune | [LinkedIn](https://www.linkedin.com/in/your-profile)
+**Shailesh Pawar** | [LinkedIn](https://www.linkedin.com/in/your-profile)
